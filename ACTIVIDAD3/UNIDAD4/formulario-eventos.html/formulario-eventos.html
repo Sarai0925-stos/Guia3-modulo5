@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro al Taller de Herramientas Digitales</title>
+</head>
+<body>
+
+    <h1 style="text-align:center;">
+        Registro al Taller de Herramientas Digitales para la Educación Técnica
+    </h1>
+
+    <form>
+
+        <!-- Datos personales -->
+        <fieldset>
+            <legend>Datos Personales</legend>
+
+            <label for="nombre">Nombre completo:</label><br>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Escribe tu nombre completo"
+                   required maxlength="60"><br><br>
+
+            <label for="cedula">Cédula o ID:</label><br>
+            <input type="text" id="cedula" name="cedula"
+                   placeholder="000-0000000-0"
+                   required maxlength="13"><br><br>
+
+            <label for="fechanac">Fecha de nacimiento:</label><br>
+            <input type="date" id="fechanac" name="fechanac"><br><br>
+
+            <label for="correo">Correo electrónico:</label><br>
+            <input type="email" id="correo" name="correo"
+                   placeholder="ejemplo@correo.com" required><br><br>
+
+            <label for="telefono">Teléfono:</label><br>
+            <input type="tel" id="telefono" name="telefono"
+                   placeholder="809-000-0000"><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Información académica -->
+        <fieldset>
+            <legend>Información Académica</legend>
+
+            <label for="carrera">Carrera:</label><br>
+            <select id="carrera" name="carrera" required>
+                <option value="">Seleccione su carrera</option>
+                <option value="informatica">Informática</option>
+                <option value="contabilidad">Contabilidad</option>
+                <option value="electronica">Electrónica</option>
+                <option value="administracion">Administración</option>
+            </select><br><br>
+
+            <label>Asignaturas de interés:</label><br>
+            <input type="checkbox" name="asig" value="discreta"> Matemática Discreta
+            <input type="checkbox" name="asig" value="programacion"> Programación Web
+            <input type="checkbox" name="asig" value="redes"> Redes
+            <input type="checkbox" name="asig" value="basedatos"> Base de Datos
+            <input type="checkbox" name="asig" value="logica"> Lógica Computacional
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Información del evento -->
+        <fieldset>
+            <legend>Información del Evento</legend>
+
+            <label for="evento">Evento:</label><br>
+            <select id="evento" name="evento" required>
+                <option value="">Seleccione el evento</option>
+                <option value="taller1">Taller de Herramientas Digitales</option>
+                <option value="taller2">Taller de Programación Web</option>
+                <option value="taller3">Seminario de Redes</option>
+            </select><br><br>
+
+            <label>Modalidad:</label><br>
+            <input type="radio" name="modalidad" value="presencial"> Presencial
+            <input type="radio" name="modalidad" value="virtual"> Virtual
+            <br><br>
+
+            <label>Horarios disponibles:</label><br>
+            <input type="checkbox" name="horario" value="manana"> Mañana
+            <input type="checkbox" name="horario" value="tarde"> Tarde
+            <input type="checkbox" name="horario" value="noche"> Noche
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Comentarios -->
+        <fieldset>
+            <legend>Comentarios adicionales</legend>
+            <textarea name="comentarios" rows="4" cols="60"
+                      placeholder="Escribe tus sugerencias o comentarios..."></textarea>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpiar">
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Video en HTML</title>
+</head>
+<body>
+
+    <h1>Inserción de Video en HTML5</h1>
+
+    <h2>Video local con controles, tamaño y poster</h2>
+    <video src="videos/mi_video.mp4"
+           width="560"
+           height="315"
+           controls
+           poster="imagenes/portada.jpg">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <br><br>
+
+    <h2>Video con múltiples formatos (mayor compatibilidad)</h2>
+    <video width="560" height="315" controls poster="imagenes/portada.jpg">
+        <source src="videos/mi_video.mp4" type="video/mp4">
+        <source src="videos/mi_video.webm" type="video/webm">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+
+    <h1>Formulario de Registro</h1>
+
+    <form>
+
+        <label>Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre">
+        <br><br>
+
+        <label>Selecciona tu curso:</label>
+        <select>
+            <option>--Seleccione--</option>
+            <optgroup label="Programación">
+                <option>Programación Web</option>
+                <option>Programación en C#</option>
+            </optgroup>
+            <optgroup label="Matemáticas">
+                <option>Matemática Discreta</option>
+                <option>Álgebra</option>
+            </optgroup>
+            <optgroup label="Idiomas">
+                <option>Inglés Técnico</option>
+                <option>Francés Básico</option>
+            </optgroup>
+        </select>
+        <br><br>
+
+        <!-- Selección múltiple -->
+        <h3>Ejemplo con Multiple Size</h3>
+        <label for="lenguajes">Selecciona tus lenguajes favoritos:</label>
+        <select id="lenguajes" name="lenguajes[]" multiple size="4">
+            <option value="python">Python</option>
+            <option value="javascript">JavaScript</option>
+            <option value="csharp">C#</option>
+            <option value="java">Java</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea -->
+        <h3>Textos largos con textarea</h3>
+        <label for="comentario">Escribe tus comentarios:</label><br>
+        <textarea id="comentario" name="comentario"
+                  rows="5" cols="40"
+                  placeholder="Escribe aquí tu opinión..."
+                  required></textarea>
+        <br><br>
+
+        <!-- Meter -->
+        <h3>Agrega un medidor de valor usando la etiqueta meter</h3>
+        <label for="bateria">Nivel de batería:</label><br>
+        <meter id="bateria" min="0" max="100"
+               low="20" high="80"
+               optimum="100" value="65">
+            65%
+        </meter>
+        <br><br>
+
+        <!-- Progress -->
+        <h3>Agrega un progressbar para mostrar el avance de una tarea en curso</h3>
+        <label for="progreso">Progreso de la tarea:</label><br>
+        <progress id="progreso" value="70" max="100">70%</progress>
+        <br><br>
+
+        <!-- Details / Summary -->
+        <h3>Agrega un título que puede expandirse con summary</h3>
+        <details>
+            <summary>¿Qué es HTML?</summary>
+            <p>HTML (HyperText Markup Language) es el lenguaje estándar para crear páginas web.
+               Permite estructurar el contenido mediante etiquetas.</p>
+        </details>
+
+    </form>
+
+</body>
+</html>
